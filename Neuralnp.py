@@ -38,7 +38,7 @@ def ReLU(Z):
     return np.maximum(Z, 0)
 
 
-# Funcion de activacion para la capa de output (transorfma los resulatos a un un digito entre 0 y 1)
+# Funcion de activacion para la capa de output (transforma los resultados a un un digito entre 0 y 1)
 def softmax(Z):
     A = np.exp(Z) / sum(np.exp(Z))
     return A
